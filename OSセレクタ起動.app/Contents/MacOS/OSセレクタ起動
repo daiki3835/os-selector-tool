@@ -1,0 +1,10 @@
+#!/bin/zsh
+set -euo pipefail
+
+PROJECT_DIR='/Users/daiki.miyasako/AI推進/01_active-projects/os-selector-tool'
+LOG_FILE='/tmp/os-selector-tool-launch.log'
+
+cd "$PROJECT_DIR"
+
+# Build and launch the Electron app without opening Terminal.
+/bin/zsh -lc 'npm run app:start' >>"$LOG_FILE" 2>&1
